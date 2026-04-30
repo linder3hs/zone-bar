@@ -1,0 +1,10 @@
+.build/
+*.o
+*.d
+*.swp
+.DS_Store
+ZoneBar.app/
+Package.resolved
+.swiftpm/
+xcuserdata/
+*.xcodeproj/
